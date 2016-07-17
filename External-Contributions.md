@@ -5,7 +5,7 @@ contributing? Great! Thanks so much for your enthusiasm. All of our
 open-source code is setup to be developed by anyone that is willing
 and able to write the code.
 
-1. Go to our [projects](https://github.com/SEELab/enaR) page. Look
+1. Go to our [project](https://github.com/SEELab/enaR) page. Look
 through the current set of issues that we're working on check to make
 sure we're not already working on the feature you're interested in
 developing!
