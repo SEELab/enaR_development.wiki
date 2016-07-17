@@ -15,6 +15,7 @@ how we get things done.
 If you aren't associated with any of our primary team institutions,
 head to our page on [[External-Contributions]].
 
+Also, be sure to check out our Wiki on using [enaR](https://github.com/SEELab/enaR/wiki).
 
 
 
