@@ -14,7 +14,7 @@
    from team members through Github's
    [issue system](https://guides.github.com/features/issues/) and via
    [Slack](https://slack.com/). Also, check out
-   [Huboard](https://huboard.com/) for a nice interface to Issues and
+   [Waffle.io](https://waffle.io/SEELab/enaR) for a nice interface to Issues and
    Milestones.
 4. Regularly [commit changes](http://chris.beams.io/posts/git-commit/)
    and push them to the github server
