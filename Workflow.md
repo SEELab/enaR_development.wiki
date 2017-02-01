@@ -1,3 +1,7 @@
+### Basic Workflow
+
+[[img/git_dev_diagram.png]]
+
 0. Make sure git is
    [installed](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
    and [configured](https://help.github.com/articles/set-up-git/) on
