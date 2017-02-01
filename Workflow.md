@@ -1,5 +1,3 @@
-### Basic Workflow
-
 [[img/git_dev_diagram.png]]
 
 0. Make sure git is
