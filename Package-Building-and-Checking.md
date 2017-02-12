@@ -1,5 +1,7 @@
 Although the package can be installed directly from github using the <tt>devtools</tt> function <b>insatll_github</b>, maintaining the package on CRAN makes the package available via a system of mirrored servers all over the world and keeps the package sync with the broader R community. Here's how to take the raw repository and turn it into a CRAN ready package:
 
+Before starting, make sure that your R version is current or beta. 
+
 00. Checkout the development branch and make sure that all of the features have been added and update the CHANGELOG.
 0. Update the DESCRIPTION file: date, version and any package dependencies  or other things that have changed.
 1. Update vignettes/enaR-vignette.pdf if it has changed.
