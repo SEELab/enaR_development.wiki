@@ -5,7 +5,7 @@ Although the package can be installed directly from github using the <tt>devtool
 1. Update vignettes/enaR-vignette.pdf if it has changed.
 2. Use roxygen2::roxygenize('enaR') to update the NAMESPACE and the help files. 
 3. Run <b>R CMD build --resave-data=best enaR</b> to build the package.
-4. Run <b>R CMD check --as-cran enaR_<version></b> where <version> is the current version number.
+4. Run <b>R CMD check --as-cran enaR_xx.xx.xx</b> where <version> is the current version number.
 5. Make changes as needs be and repeat the previous steps depending on the issues that are reported in the check.
 6. Commit all of these changes and push them to github. 
 7. Once all checks are passed with no errors, warnings or notes, proceed to [[Releases]].
