@@ -1,5 +1,7 @@
 **enaModels: Ecosystem Network Models**
 
+*Adding a new model*
+
 0. In the *enaR* repo, pull a new feature branch (``` git checkout -b
    <NAME> ```) off of *develop* and name it for the model being added
    (10 characters or less).
