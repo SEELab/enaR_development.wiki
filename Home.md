@@ -11,6 +11,8 @@ For members of our institutional teams (UNCW and Harvard Forest):
 page and get an idea of what we're doing.
 - Head over to our [[Working-as-a-Team]] and [[Workflow]] pages to see
 how we get things done.
+- If you'd like to report a bug, first check that you're using the most current version of the package (i.e. on CRAN or the master branch). If the bug persists, submit an issue with a reproducible example (i.e. describe the bug and include code to produce the bug and information about your system).
+- If you'd like to propose a new feature, take a look at our [New Features](https://github.com/SEELab/enaR/wiki/New-Features) page. 
 
 If you aren't associated with any of our primary team institutions,
 head to our page on [[External-Contributions]].
