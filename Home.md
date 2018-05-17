@@ -19,5 +19,5 @@ head to our page on [[External-Contributions]].
 
 Also, be sure to check out our Wiki on using [enaR](https://github.com/SEELab/enaR/wiki).
 
-
+Note for all collaborators, we adhere to the [Open Data Science Code of Conduct](https://odsc.com/code-of-conduct), please review this and contribute to an open and safe scientific coding community. 
 
